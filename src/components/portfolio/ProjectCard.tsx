@@ -34,8 +34,7 @@ export function ProjectCard({ project }: Props) {
       <div className="p-6">
         <div className="flex items-start justify-between gap-4">
           <div className="min-w-0">
-            <p className="text-[10px] font-mono uppercase tracking-widest text-fg-muted">{project.year}</p>
-            <h3 className="mt-1 truncate text-lg font-semibold text-fg">
+            <h3 className="truncate text-lg font-semibold text-fg">
               <Link href={`/projects/${project.slug}`} className="transition-colors hover:text-primary">
                 {project.title}
               </Link>

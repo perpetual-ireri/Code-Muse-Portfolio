@@ -21,6 +21,14 @@ export const metadata: Metadata = {
   },
   description:
     "Software engineering portfolio of Perpetual Ireri — full-stack development, backend architecture, AI integration and scalable digital products.",
+  
+  // THIS IS WHERE THE ICONS GO
+  icons: {
+    icon: "/icon.png", 
+    shortcut: "/icon.png",
+    apple: "/icon.png",
+  },
+  
   keywords: [
     "software engineer",
     "full-stack developer",

@@ -1,8 +1,9 @@
 ﻿import { profile } from "@/data/profile";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { Code2, Server, Sparkles, Layers, Database, Workflow, Smartphone, Gamepad2, Lightbulb, Search } from "lucide-react";
+import { Code2, Server, Sparkles, Layers, Database, Workflow, Smartphone, Gamepad2, Lightbulb } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
+import Image from "next/image";
 
 const areas: { icon: LucideIcon; label: string }[] = [
   { icon: Code2, label: "Software Engineering" },
@@ -65,15 +66,15 @@ export function About() {
 
           <Reveal delay={0.2} className="md:col-span-2">
             <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-border bg-card">
-              <div className="grid h-full w-full place-items-center bg-gradient-to-br from-primary/10 via-transparent to-electric/10 text-center">
-                <div className="p-8">
-                  <Search size={32} className="mx-auto mb-3 text-primary/60" />
-                  <p className="text-sm font-medium text-fg">Profile photograph</p>
-                  <p className="mt-2 text-xs text-fg-muted">
-                    Replace public/images/profile/profile.jpg
-                  </p>
-                </div>
-              </div>
+              <Image
+                src="/images/profile/profile.jpg" 
+                alt={profile.name}
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 40vw"
+                priority
+              />
+              <div className="absolute inset-0 rounded-2xl ring-1 ring-inset ring-white/10" />
             </div>
           </Reveal>
         </div>

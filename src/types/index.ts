@@ -2,7 +2,6 @@ export interface Project {
   slug: string;
   title: string;
   category: string;
-  year: string;
   status: "live" | "development" | "concept";
   shortDescription: string;
   overview: string;
@@ -17,6 +16,7 @@ export interface Project {
   liveUrl?: string;
   repoUrl?: string;
   role?: string;
+  hidden?: boolean;
 }
 
 export interface Experience {

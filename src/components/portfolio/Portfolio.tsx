@@ -12,14 +12,18 @@ const ALL = "All";
 export function Portfolio() {
   const [filter, setFilter] = useState<string>(ALL);
 
-  const categories = useMemo(() => {
-    const set = new Set(projects.map((p) => p.category));
-    return [ALL, ...Array.from(set)];
+  const visibleProjects = useMemo(() => {
+    return projects.filter((p) => !p.hidden);
   }, []);
 
+  const categories = useMemo(() => {
+    const set = new Set(visibleProjects.map((p) => p.category));
+    return [ALL, ...Array.from(set)];
+  }, [visibleProjects]);
+
   const visible = filter === ALL
-    ? projects
-    : projects.filter((p) => p.category === filter);
+    ? visibleProjects
+    : visibleProjects.filter((p) => p.category === filter);
 
   return (
     <section id="portfolio" className="relative py-24 md:py-32">

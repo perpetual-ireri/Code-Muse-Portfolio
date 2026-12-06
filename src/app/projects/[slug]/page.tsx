@@ -34,7 +34,7 @@ export default function CaseStudyPage({ params }: { params: { slug: string } }) 
 
           <div className="mt-6 flex flex-col gap-4">
             <p className="text-xs font-mono uppercase tracking-widest text-primary">
-              {project.category} · {project.year}
+              {project.category}
             </p>
             <h1 className="text-balance text-4xl font-bold leading-[1.05] tracking-tight text-fg md:text-5xl">
               {project.title}
